@@ -1,0 +1,75 @@
+.post {
+    /* border: 2px solid red; */
+    /* height: 300px; */
+    width:300px;
+    display: flex;
+    /* flex-direction: column; */
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    gap: 10px;
+    margin: 10px;
+    /* padding: 5px; */
+    border-radius: 10px;
+    cursor: pointer;
+    /* Only Fade In */
+    /* animation: fadeIn 0.8s ease-in-out forwards; */
+          /* box-shadow: 0 0 10px 5px rgba(0, 0, 0, 0.1); */
+
+    
+}
+
+/* .post:hover{
+    background-color: rgb(215, 213, 213);
+} */
+
+/* Fade In */
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+
+
+.post-image{
+    height: 250px;
+    
+}
+.post-details{
+    /* border: 2px solid green; */
+    height: 240px;
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    /* width: 60%; */
+    gap: 10px;
+    overflow-y: hidden;
+}
+
+.info{
+    color: rgb(115, 113, 113);
+    line-height: 160%;
+    /* padding: 10px; */
+    
+}
+.author,.author a{
+    font-weight: bold;
+    color: rgb(17, 17, 17);
+    /* align-self: center; */
+    /* border: 1px solid red; */
+}
+
+.delete-icon{
+    align-self: start;
+}
+/* .post-title{
+    align-self: center;
+} */

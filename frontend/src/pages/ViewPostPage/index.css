@@ -1,0 +1,40 @@
+.post-view{
+    /* border: 2px solid red; */
+    min-height:90vh ;
+    margin-top: 10vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+.post-view-image{
+    max-width: 100%;
+    height: 300px;
+}
+
+.post-view h1{
+    font-size:100px;
+    font-style:oblique;
+}
+.post-view-buttons button{
+  padding: 5px;
+  border-radius: 5px;
+  border: 1px solid gray;
+  margin: 10px;
+  color: gray;
+  background-color: white;
+  cursor: pointer;
+}
+
+.post-view-buttons button:hover{
+    color: black;
+    border: 1px solid black;
+}
+.post-view-summary{
+    /* border: 1px solid green; */
+    width: 90%;
+    font-size: 15px;
+    line-height: 1.6;
+    /* font-weight:; */
+}

@@ -1,0 +1,25 @@
+.create-page-view {
+  /* border: 1px solid red; */
+  min-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  gap: 20px;
+  padding-left: 20px;
+}
+
+.create-page-view input[type="text"] {
+  border: 1px solid gray;
+}
+textarea {
+  width: 90%;
+  min-height: 350px;
+  padding: 10px;
+  font-size: medium;
+  font-weight: normal;
+  /* line-height: 10px; */
+}
+.create-button {
+  width: 100px;
+}

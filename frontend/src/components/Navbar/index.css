@@ -1,0 +1,73 @@
+nav {
+  /* border: 1px solid green; */
+  height: 8vh;
+  display: flex;
+  padding: 20px;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 5px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  z-index: 1 ;
+  background-color: white;
+  width: 80vw;
+  margin-left: 10%;
+}
+
+nav div {
+  /* border: 1px solid red; */
+  display: flex;
+  gap: 10px;
+}
+
+a {
+  color: black;
+  text-decoration: none;
+}
+
+.logo {
+  font-weight: bold;
+  box-shadow: 0cqh;
+}
+
+.button {
+  padding: 10px;
+  border: 1px solid black;
+  border-radius: 10px;
+  background-color: white;
+  color: black;
+  cursor: pointer;
+
+  /* Smooth animation */
+  transition: all 0.3s ease-in-out;
+
+  /* Shadow only at bottom */
+
+}
+
+.button:hover {
+  border: 1px solid transparent;
+  background-color: black;
+  color: white;
+
+  /* Stronger shadow on hover */
+  
+}
+.create-post-container{
+  /* border: 1px solid red; */
+  min-width: 100px;
+  display: felx;
+  align-items: center;
+  justify-content: space-between;
+}
+.create-post{
+  border: 1px solid rgb(43, 44, 43);
+  font-size: larger;
+  padding: 5px 10px;
+  border-radius: 5px;
+  
+}
