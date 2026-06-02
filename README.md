@@ -1,17 +1,18 @@
-<h1>Full-Stack Blogging Website Project! ✨
-</h1>
-<h3>🔑 Key Features:</h3>
- <ul "style= list-style: none;">
-<li>✅ User Authentication (Login & Register)</li>  
- <li>✅ Create, Update & Delete Posts</li> 
- <li>✅ Image Upload Support</li>
- <li>✅ Profile Page with User-Specific Controls (only owner can edit/delete)</li>
- <li>✅ Data Persistence (no more logout on refresh 🎯)</li>
- </ul>
-<h3>💻 Built using:</h3>
-<ul "style= list-style: none;">
- <li>⚡ React (Frontend)</li> 
- <li>⚡ Node.js + Express (Backend)</li>
- <li>⚡ MongoDB (Database)
-</li></ul>
-<h2>This project really helped me strengthen my skills in React, API integration, and backend development. 🚀</h2>
+# Full-Stack Blogging Website Project! ✨
+
+### 🔑 Key Features
+* 👤 **User Authentication** – Secure Login & Registration system.
+* 📝 **Full CRUD Functionality** – Create, read, update, and delete blog posts seamlessly.
+* 🖼️ **Image Upload Support** – Easily upload and host images for blog content.
+* ⚙️ **User-Specific Controls** – Dedicated profile page where only the post owner can edit or delete content.
+* 🎯 **Data Persistence** – Session management ensures you stay logged in even after refreshing.
+
+### 💻 Tech Stack
+* ⚡ **React** – Frontend UI & state management.
+* 🟢 **Node.js + Express** – Backend REST API architecture.
+* 🍃 **MongoDB** – Database for storing user profiles and blog posts.
+
+---
+
+### 🚀 Growth & Learning
+This project significantly strengthened my skills in **React**, architectural **API integration**, and scalable **backend development**. 
